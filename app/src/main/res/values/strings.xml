@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MarketPulse</string>
+    <string name="watchlist_title">My WatchList</string>
+    <string name="add_stock">+ Add To Watchlist</string>
+    <string name="refresh_prices">↻ Refresh</string>
+    <string name="search_stock">Search stocks...</string>
+    <string name="remove_stock">Remove stock</string>
+</resources>
