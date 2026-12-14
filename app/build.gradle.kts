@@ -20,7 +20,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.example.studyplanner"
+        applicationId = "com.example.marketpulse"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
